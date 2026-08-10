@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import Tilt from "react-parallax-tilt";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Github, ExternalLink, Activity, ShieldAlert, CreditCard } from "lucide-react";
+import { Github, ExternalLink, Activity, ShieldAlert, CreditCard, Brain } from "lucide-react";
 
 const PROJECTS = [
   {
@@ -19,11 +19,11 @@ const PROJECTS = [
     color: "neon-purple"
   },
   {
-    title: "CC Analytics Dashboard",
-    description: "Credit Card Customer & Transaction Analytics Dashboard providing visual insights into spending patterns and user behavior.",
+    title: "Serene Space",
+    description: "Serene Space is a digital mental health system that helps users manage stress, track moods, practice mindfulness, and improve overall emotional well-being.",
     tech: ["Python", "Matplotlib", "Pandas"],
-    icon: CreditCard,
-    color: "neon-pink"
+    icon: Brain,
+    color: "blue"
   }
 ];
 

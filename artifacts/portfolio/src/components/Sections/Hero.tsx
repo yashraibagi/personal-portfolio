@@ -60,10 +60,11 @@ export function Hero() {
                 View Projects <ArrowRight className="w-4 h-4 ml-2" />
               </GlowButton>
             </a>
-            <a href="#contact">
-              <GlowButton variant="outline" className="w-full sm:w-auto">
-                Contact Me
-              </GlowButton>
+            <a
+              href="#contact"
+              className="relative inline-flex items-center justify-center px-8 py-3.5 overflow-hidden font-display font-bold rounded-xl transition-all duration-300 group w-full sm:w-auto text-neon-cyan border-2 border-neon-cyan/50 hover:border-neon-cyan bg-transparent hover:bg-neon-cyan/10 hover:shadow-[0_0_20px_-5px_rgba(0,240,255,0.3)]"
+            >
+              <span className="relative z-10 flex items-center gap-2">Contact Me</span>
             </a>
           </div>
         </motion.div>
